@@ -1,16 +1,31 @@
-## Hi there 👋
+ # Hi, I'm Subarno Deb! 👋
 
-<!--
-**subarno-deb/subarno-deb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I'm an aspiring Computer Science student from Bangladesh.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 About Me
+- Interested in Computer Science and Technology.
+- Currently learning Python Programming.
+- Exploring Cybersecurity and Networking.
+- Preparing for my undergraduate studies abroad.
+
+## 💻 Currently Learning
+- Python
+- Programming Fundamentals
+- Computer Science Basics
+- Networking
+
+## 🎯 My Goals
+- Build practical programming projects.
+- Improve my problem-solving skills.
+- Develop my technical knowledge.
+- Explore the world of Computer Science.
+
+## 🌱 Interests
+- Technology
+- Programming
+- Cybersecurity
+- Travel and Exploration
+
+Thanks for visiting my profile!
